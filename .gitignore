@@ -25,6 +25,9 @@ erl_crash.dump
 # Ignore package tarball (built via "mix hex.build").
 portfolio-*.tar
 
+# Vercel CLI project metadata
+.vercel/
+
 # Ignore assets that are produced by build tools.
 /priv/static/assets/
 
@@ -35,3 +38,5 @@ portfolio-*.tar
 npm-debug.log
 /assets/node_modules/
 
+.vercel
+.env*

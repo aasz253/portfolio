@@ -237,20 +237,25 @@ ul {
   white-space: nowrap;
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
+.brand-logo {
+  width: 38px;
+  height: 38px;
   border: 1px solid rgba(16, 185, 129, 0.45);
   border-radius: 10px;
-  background: var(--accent-glow);
-  color: var(--accent);
-  font-size: 0.85rem;
+  object-fit: cover;
   box-shadow: 0 0 24px var(--accent-glow);
+  transition: transform 180ms var(--ease);
 }
 
-.brand span:last-child {
+.brand:hover .brand-logo {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.brand-text {
+  color: var(--text-primary);
+}
+
+.brand-text span {
   color: var(--text-muted);
 }
 
@@ -533,7 +538,6 @@ ul {
   font-family: var(--font-mono);
   font-size: 0.82rem;
   color: var(--text-muted);
-  animation: fade-up 700ms 100ms var(--ease) both;
 }
 
 .terminal-bar {
@@ -567,6 +571,80 @@ ul {
 
 .terminal .output {
   color: var(--text-primary);
+}
+
+/* ---------- Photos ---------- */
+
+.hero-visual {
+  display: grid;
+  gap: 1.25rem;
+  animation: fade-up 700ms 100ms var(--ease) both;
+}
+
+.profile-photo-card,
+.photo-card {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  box-shadow: var(--shadow-card);
+}
+
+.profile-photo-card {
+  width: min(100%, 300px);
+  justify-self: end;
+  aspect-ratio: 3 / 4;
+}
+
+.profile-photo-card img,
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 400ms var(--ease);
+}
+
+.profile-photo-card:hover img,
+.photo-card:hover img {
+  transform: scale(1.04);
+}
+
+.profile-photo-card figcaption,
+.photo-card figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 2.5rem 1rem 1rem;
+  background: linear-gradient(transparent, rgba(9, 13, 22, 0.95));
+}
+
+.caption-name {
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.caption-role {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+}
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+.photo-card {
+  aspect-ratio: 4 / 5;
 }
 
 .hero-metrics {
@@ -1121,6 +1199,15 @@ select.contact-input {
   .grid-3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .hero-visual {
+    grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .profile-photo-card {
+    justify-self: start;
+  }
 }
 
 @media (max-width: 760px) {
@@ -1230,8 +1317,16 @@ select.contact-input {
   .grid-2,
   .grid-3,
   .featured-grid,
-  .project-grid {
+  .project-grid,
+  .photo-gallery,
+  .hero-visual {
     grid-template-columns: 1fr;
+  }
+
+  .profile-photo-card {
+    width: 100%;
+    max-width: 340px;
+    justify-self: center;
   }
 
   .featured-grid .project-card:first-child {

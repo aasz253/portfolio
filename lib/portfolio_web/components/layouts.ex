@@ -19,8 +19,8 @@ defmodule PortfolioWeb.Layouts do
     <header class="site-header">
       <nav class="nav" aria-label="Primary navigation">
         <a href={~p"/"} class="brand" aria-label="SifunaCodex home">
-          <span class="brand-mark" aria-hidden="true">S</span>
-          <span>sifuna<span>.codex</span></span>
+          <img src={~p"/images/sifunacodex-logo.jpg"} alt="" class="brand-logo" />
+          <span class="brand-text">sifuna<span>.codex</span></span>
         </a>
 
         <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation" />
@@ -52,8 +52,8 @@ defmodule PortfolioWeb.Layouts do
       <div class="container footer-inner">
         <div>
           <a href={~p"/"} class="brand">
-            <span class="brand-mark" aria-hidden="true">S</span>
-            <span>sifuna<span>.codex</span></span>
+            <img src={~p"/images/sifunacodex-logo.jpg"} alt="" class="brand-logo" />
+            <span class="brand-text">sifuna<span>.codex</span></span>
           </a>
           <p class="footer-meta">Break. Secure. Repeat. — Nairobi, Kenya · Remote worldwide.</p>
         </div>
