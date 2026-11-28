@@ -1,0 +1,191 @@
+<Layouts.app flash={@flash} page={:home}>
+  <section class="page-hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><span class="badge-dot"></span>Available for Global Remote & Engineering Roles</span>
+        <h1 class="mt-6">
+          Anthony Sifuna
+          <span>AI DevSecOps Engineer · Software Engineer · Cybersecurity Engineer</span>
+        </h1>
+        <p class="lead">
+          Founder of <strong class="text-accent">SifunaCodex</strong>. I build intelligent,
+          production-oriented systems that are deployed, monitored and defensible — not just demos.
+          Based in Kenya, shipping for teams worldwide.
+        </p>
+        <div class="hero-actions">
+          <a href={~p"/projects#systems"} class="btn btn-primary">
+            Explore Systems <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href={~p"/contact#resume"} class="btn btn-secondary">View Resume</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>05+</strong>
+            <span>flagship systems shipped</span>
+          </div>
+          <div class="metric">
+            <strong>03</strong>
+            <span>core engineering pillars</span>
+          </div>
+          <div class="metric">
+            <strong>01</strong>
+            <span>philosophy: Break. Secure. Repeat.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="terminal" aria-label="Engineering philosophy terminal">
+        <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <code><span class="prompt">$</span>
+        cat philosophy.md <span class="output">Break. Secure. Repeat.</span>
+
+        <span class="prompt">$</span>
+        deploy --production <span class="output">✓ SAST + dependency scan</span>
+        <span class="output">✓ container hardened</span>
+        <span class="output">✓ monitored &amp; defensible</span>
+
+        <span class="prompt">$</span>
+        echo $LOCATION <span class="output">Nairobi, Kenya · remote</span></code>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pillars">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What I do</span>
+        <h2>Three pillars, one delivery standard.</h2>
+        <p>
+          Every engagement combines security, automation and real-world operability so the result
+          survives contact with production.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">AI</div>
+          <h3>AI &amp; LLM Engineering</h3>
+          <p>
+            Grounded RAG assistants, tool-using agents and model-serving pipelines with evaluation,
+            guardrails and LLMOps observability built in.
+          </p>
+          <div class="tag-row">
+            <span class="tag">RAG</span><span class="tag">LLMOps</span><span class="tag">Python</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">SEC</div>
+          <h3>DevSecOps &amp; Cloud Security</h3>
+          <p>
+            Hardened CI/CD, least-privilege IAM, container scanning and automated gates that turn
+            security reviews into fast, repeatable pipelines.
+          </p>
+          <div class="tag-row">
+            <span class="tag">GitHub Actions</span><span class="tag">Trivy</span><span class="tag">Zero Trust</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">WEB</div>
+          <h3>Full-Stack Systems</h3>
+          <p>
+            Secure APIs and polished interfaces — from Elixir/Phoenix and Python/FastAPI backends to
+            React frontends and payment integrations.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Phoenix</span><span class="tag">React</span><span class="tag">PostgreSQL</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Featured work</span>
+        <h2>Systems built to be used, not just shown.</h2>
+        <p>
+          A quick scan of three flagship builds. The full case-study set lives on the systems page.
+        </p>
+      </div>
+
+      <div class="featured-grid">
+        <article class="card project-card">
+          <div class="project-top">
+            <div>
+              <span class="project-index">01 / CLI TOOLING</span>
+              <h3 class="mt-2">PushForge CLI</h3>
+            </div>
+            <span class="tag">PyPI · Python</span>
+          </div>
+          <p>
+            A command-line automation tool published on PyPI that streamlines GitHub publishing
+            workflows and enforces pre-push checks before code leaves a developer's machine.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">PyPI</span><span class="tag">GitHub API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aasz253/PushForge" target="_blank" rel="noopener">Source ↗</a>
+            <a href="https://pypi.org/project/pushforge/" target="_blank" rel="noopener">On PyPI ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <div>
+              <span class="project-index">02 / SECURITY</span>
+              <h3 class="mt-2">ZeroTrust-Hub</h3>
+            </div>
+            <span class="tag">Security Architecture</span>
+          </div>
+          <p>
+            Identity-first security platform implementing strict verification, least-privilege
+            policies and automated CI/CD security gates for distributed teams.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Zero Trust</span><span class="tag">IAM</span><span class="tag">CI/CD Gates</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aasz253/ZeroTrust-Hub-" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-top">
+            <div>
+              <span class="project-index">03 / HEALTHCARE</span>
+              <h3 class="mt-2">Lumino Health Platform</h3>
+            </div>
+            <span class="tag">Healthcare</span>
+          </div>
+          <p>
+            Patient-facing healthcare platform hardened with PostgreSQL <code>pgcrypto</code>
+            field-level encryption, parameterized queries and secure REST endpoints.
+          </p>
+          <div class="tag-row">
+            <span class="tag">PostgreSQL pgcrypto</span><span class="tag">Secure REST</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aasz253/lumino" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="callout mt-8">
+        <div>
+          <h3>More systems, client work and live platforms.</h3>
+          <p>
+            Including ASDO, Flavor Lab Hotel Kakamega, Rentflow Homes and AI security pipelines.
+          </p>
+        </div>
+        <a href={~p"/projects#systems"} class="btn btn-primary">
+          See all systems <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</Layouts.app>

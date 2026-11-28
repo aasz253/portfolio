@@ -1,0 +1,132 @@
+<Layouts.app flash={@flash} page={:services}>
+  <section class="page-hero" id="services">
+    <div class="container">
+      <span class="badge"><span class="badge-dot"></span>Consulting &amp; engineering</span>
+      <h1 class="mt-6">Secure AI, automated delivery, durable systems.</h1>
+      <p class="lead mt-6">
+        Four focused verticals drawn from production work at SifunaCodex and KORUSA. Each engagement
+        ends with running code, documented controls and a team that can operate it.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <article class="card service-card">
+        <div class="card-icon" aria-hidden="true">AI</div>
+        <h3>Secure AI &amp; LLMOps Pipelines</h3>
+        <p>
+          Retrieval-grounded assistants and agents that stay useful and safe once real users arrive.
+        </p>
+        <ul>
+          <li>RAG systems with grounded sources and citations</li>
+          <li>Prompt-injection and data-leakage guardrails</li>
+          <li>Model serving, evaluation and observability</li>
+          <li>Pipeline security from ingestion to inference</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">RAG</span><span class="tag">LLMOps</span><span class="tag">Python</span>
+        </div>
+      </article>
+
+      <article class="card service-card">
+        <div class="card-icon" aria-hidden="true">CI</div>
+        <h3>DevSecOps &amp; CI/CD Automation</h3>
+        <p>
+          Pipelines that make the secure path the fastest path — repeatable, auditable and boring in
+          the best way.
+        </p>
+        <ul>
+          <li>Docker and Kubernetes deployment hardening</li>
+          <li>GitHub Actions workflows with automated gates</li>
+          <li>Bandit, Trivy, SAST and DAST integration</li>
+          <li>Secrets management and least-privilege runners</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Actions</span>
+        </div>
+      </article>
+
+      <article class="card service-card">
+        <div class="card-icon" aria-hidden="true">SEC</div>
+        <h3>Application Security &amp; Penetration Testing</h3>
+        <p>
+          Find what would break, fix it at the right layer and prove the fix holds under repeat
+          testing.
+        </p>
+        <ul>
+          <li>OWASP-aligned hardening for web and APIs</li>
+          <li>Identity, access and session review</li>
+          <li>API security audits and threat modelling</li>
+          <li>Vulnerability assessments with remediation plans</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">OWASP</span><span class="tag">IAM</span><span class="tag">API Security</span>
+        </div>
+      </article>
+
+      <article class="card service-card">
+        <div class="card-icon" aria-hidden="true">APP</div>
+        <h3>Custom Full-Stack &amp; Payment Systems</h3>
+        <p>
+          Product engineering with security and operability treated as features, not follow-up
+          tickets.
+        </p>
+        <ul>
+          <li>Python/FastAPI and Elixir/Phoenix backends</li>
+          <li>React and Next.js interfaces</li>
+          <li>M-Pesa Daraja and Paystack integrations</li>
+          <li>PostgreSQL data modelling and secure REST design</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Phoenix</span><span class="tag">FastAPI</span><span class="tag">M-Pesa</span>
+          <span class="tag">Paystack</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Engagement model</span>
+        <h2>How a project runs.</h2>
+        <p>Small enough to move fast, rigorous enough to survive production.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>Scope &amp; threat model</h3>
+          <p>
+            A short deep-dive into the system, its users, data flows and the failure modes that matter.
+          </p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>Build &amp; gate</h3>
+          <p>
+            Incremental delivery with security checks wired into every push and a clear definition of done.
+          </p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>Harden &amp; hand over</h3>
+          <p>
+            Production deployment, monitoring, documentation and a team ready to operate what was built.
+          </p>
+        </article>
+      </div>
+
+      <div class="callout mt-8">
+        <div>
+          <h3>Not sure which vertical fits?</h3>
+          <p>Send the rough scope — I'll help frame it into a focused engagement.</p>
+        </div>
+        <a href={~p"/contact#contact-form"} class="btn btn-primary">
+          Discuss a project <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</Layouts.app>

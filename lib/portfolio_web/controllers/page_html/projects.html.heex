@@ -1,0 +1,213 @@
+<Layouts.app flash={@flash} page={:projects}>
+  <section class="page-hero" id="projects">
+    <div class="container">
+      <span class="badge"><span class="badge-dot"></span>Systems &amp; case studies</span>
+      <h1 class="mt-6">Proof over claims.</h1>
+      <p class="lead mt-6">
+        A selection of platforms, tools and security work built for real users. Filter by vertical to
+        see the problem, the architecture and the controls that shipped with it.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="systems">
+    <div class="container projects-board">
+      <input class="filter-radio" type="radio" name="project-filter" id="filter-all" checked />
+      <input class="filter-radio" type="radio" name="project-filter" id="filter-ai" />
+      <input class="filter-radio" type="radio" name="project-filter" id="filter-security" />
+      <input class="filter-radio" type="radio" name="project-filter" id="filter-fullstack" />
+
+      <div class="filter-tabs" role="group" aria-label="Filter projects by category">
+        <label for="filter-all">All</label>
+        <label for="filter-ai">AI &amp; LLMOps</label>
+        <label for="filter-security">DevSecOps &amp; Security</label>
+        <label for="filter-fullstack">Full-Stack &amp; CLI</label>
+      </div>
+
+      <div class="project-grid">
+        <article class="card" data-category="fullstack">
+          <span class="project-index">01 / PYPI · PYTHON</span>
+          <h3>PushForge CLI</h3>
+          <div>
+            <span class="project-section-label">Problem</span>
+            <p>GitHub publishing was repetitive and easy to get wrong right before a release.</p>
+          </div>
+          <div>
+            <span class="project-section-label">Architecture &amp; security</span>
+            <p>
+              A Python CLI published on PyPI that drives GitHub publishing workflows and enforces
+              pre-push checks so bad state never reaches the remote.
+            </p>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">PyPI</span><span class="tag">GitHub API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aasz253/PushForge" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://pypi.org/project/pushforge/" target="_blank" rel="noopener">PyPI ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="security">
+          <span class="project-index">02 / SECURITY ARCHITECTURE</span>
+          <h3>ZeroTrust-Hub</h3>
+          <div>
+            <span class="project-section-label">Problem</span>
+            <p>Distributed teams needed strong identity guarantees without slowing delivery.</p>
+          </div>
+          <div>
+            <span class="project-section-label">Architecture &amp; security</span>
+            <p>
+              Strict identity verification, least-privilege access policies and automated CI/CD
+              security gates enforced as code.
+            </p>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Zero Trust</span><span class="tag">IAM</span><span class="tag">CI/CD Gates</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aasz253/ZeroTrust-Hub-" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="fullstack security">
+          <span class="project-index">03 / HEALTHCARE</span>
+          <h3>Lumino Health Platform</h3>
+          <div>
+            <span class="project-section-label">Problem</span>
+            <p>
+              Patient data demanded confidentiality without breaking everyday clinical workflows.
+            </p>
+          </div>
+          <div>
+            <span class="project-section-label">Architecture &amp; security</span>
+            <p>
+              PostgreSQL <code>pgcrypto</code> field-level encryption, parameterized queries and
+              hardened REST endpoints with strict access control.
+            </p>
+          </div>
+          <div class="tag-row">
+            <span class="tag">PostgreSQL</span><span class="tag">pgcrypto</span><span class="tag">REST API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aasz253/lumino" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="fullstack security">
+          <span class="project-index">04 / REAL ESTATE &amp; BILLING</span>
+          <h3>Rentflow Homes</h3>
+          <div>
+            <span class="project-section-label">Problem</span>
+            <p>Property listings and tenant billing needed one reliable, automated backend.</p>
+          </div>
+          <div>
+            <span class="project-section-label">Architecture &amp; security</span>
+            <p>
+              FastAPI services, React frontend, PostgreSQL persistence and automated payment
+              webhooks with signature verification and idempotent processing.
+            </p>
+          </div>
+          <div class="tag-row">
+            <span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">PostgreSQL</span>
+            <span class="tag">Webhooks</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/aasz253/RentFlow" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="ai security">
+          <span class="project-index">05 / AI &amp; LLMOPS</span>
+          <h3>LLM &amp; RAG Security Pipelines</h3>
+          <div>
+            <span class="project-section-label">Problem</span>
+            <p>Useful AI assistants need grounding and guardrails before they touch real data.</p>
+          </div>
+          <div>
+            <span class="project-section-label">Architecture &amp; security</span>
+            <p>
+              Grounded generation with retrieval, prompt-injection defenses, SAST, dependency
+              scanning, container hardening and LLMOps guardrails around model serving.
+            </p>
+          </div>
+          <div class="tag-row">
+            <span class="tag">RAG</span><span class="tag">LLMOps</span><span class="tag">SAST</span>
+            <span class="tag">Trivy</span>
+          </div>
+          <div class="project-links">
+            <a
+              href="https://github.com/aasz253/AI-Knowledge-Assistant"
+              target="_blank"
+              rel="noopener"
+            >Reference ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="fullstack security">
+          <span class="project-index">06 / CLIENT PLATFORM · LIVE</span>
+          <h3>ASDO</h3>
+          <div>
+            <span class="project-section-label">Problem</span>
+            <p>
+              A client platform needing a dependable web presence and secure service delivery.
+            </p>
+          </div>
+          <div>
+            <span class="project-section-label">Architecture &amp; security</span>
+            <p>
+              Delivered with SifunaCodex's secure-by-default approach: hardened deployment,
+              disciplined access control and maintainable backend workflows.
+            </p>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Web platform</span><span class="tag">Secure deployment</span>
+          </div>
+          <div class="project-links">
+            <a href="https://asdo.co.ke" target="_blank" rel="noopener">Live: asdo.co.ke ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="fullstack">
+          <span class="project-index">07 / HOSPITALITY · LIVE</span>
+          <h3>The Flavour Lab Hotel Kakamega</h3>
+          <div>
+            <span class="project-section-label">Problem</span>
+            <p>A hotel needing a clear, fast and discoverable digital front door for guests.</p>
+          </div>
+          <div>
+            <span class="project-section-label">Architecture &amp; security</span>
+            <p>
+              Responsive guest-facing website with resilient hosting, tidy assets and practical
+              contact pathways for booking enquiries.
+            </p>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Responsive web</span><span class="tag">Hospitality</span>
+          </div>
+          <div class="project-links">
+            <a
+              href="https://theflavourlabhotelkakamega.com"
+              target="_blank"
+              rel="noopener"
+            >
+              Live: theflavourlabhotelkakamega.com ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container callout">
+      <div>
+        <h3>Have a system that needs hardening or shipping?</h3>
+        <p>I take on focused engineering and security engagements remotely.</p>
+      </div>
+      <a href={~p"/contact#contact-form"} class="btn btn-primary">
+        Start a conversation <span class="btn-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+</Layouts.app>

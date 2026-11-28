@@ -1,0 +1,151 @@
+<Layouts.app flash={@flash} page={:about}>
+  <section class="page-hero" id="about">
+    <div class="container">
+      <span class="badge"><span class="badge-dot"></span>Founder · SifunaCodex</span>
+      <h1 class="mt-6">Engineering is a security problem first.</h1>
+      <p class="lead mt-6">
+        I'm Anthony Sifuna — an AI DevSecOps engineer, software engineer and cybersecurity practitioner
+        building systems that are deployable, observable and defensible. My work spans secure APIs,
+        LLM/RAG pipelines and the automation that keeps them safe after launch.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div>
+        <span class="eyebrow">The journey</span>
+        <h2>From Computer Science fundamentals to production security.</h2>
+        <p class="muted mt-6">
+          I started with the fundamentals — C, C++, Java, Kotlin, Python and later Elixir — learning
+          how systems behave close to the metal before moving up the stack. That grounding shaped a
+          simple belief: you cannot secure what you do not understand.
+        </p>
+        <p class="muted mt-6">
+          Today I operate across the full lifecycle: threat-modelling a feature, writing the service,
+          wiring the CI/CD gates, hardening the container and making sure the running system can be
+          monitored and recovered. At SifunaCodex I do this end-to-end for clients; at KORUSA I led
+          application and network security work with a distributed international team.
+        </p>
+        <p class="muted mt-6">
+          The philosophy is stated plainly:
+          <strong class="text-accent">Break. Secure. Repeat.</strong>
+          Find the failure mode, close it with automation, then ship again with confidence.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon" aria-hidden="true">{}</div>
+        <h3>Stack fluency</h3>
+        <p>Languages and platforms I work with daily.</p>
+        <div class="tag-row">
+          <span class="tag">Elixir / Phoenix</span><span class="tag">Python</span><span class="tag">FastAPI</span>
+          <span class="tag">C / C++</span><span class="tag">Java</span><span class="tag">Kotlin</span>
+          <span class="tag">React / Next.js</span><span class="tag">PostgreSQL</span>
+          <span class="tag">Docker</span><span class="tag">Kubernetes</span>
+        </div>
+        <hr class="divider" />
+        <h3>Where I work</h3>
+        <p>Nairobi / Western Kenya, collaborating remotely with teams across time zones.</p>
+        <div class="tag-row">
+          <span class="tag">Remote-first</span><span class="tag">Distributed teams</span>
+          <span class="tag">Africa &amp; global</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div class="section-head">
+        <span class="eyebrow">Experience</span>
+        <h2>A timeline of shipped work.</h2>
+        <p>Founder-led delivery, security leadership and hardware engineering.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-period">Founder · Present</span>
+          <h3>SifunaCodex — AI DevSecOps Engineer</h3>
+          <p>
+            End-to-end delivery of full-stack platforms, LLM/RAG pipelines, secure APIs and
+            automated CI/CD workflows for clients shipping real products.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-period">Security Lead</span>
+          <h3>KORUSA — DevSecOps / Security</h3>
+          <p>
+            Application and network security projects, vulnerability assessments and
+            secure-systems engineering with a distributed international team.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-period">Industrial training</span>
+          <h3>IoT &amp; Hardware Engineering</h3>
+          <p>
+            Built an IoT smart street-lighting and vehicle-counting system — embedded sensing,
+            reliable data collection and practical deployment constraints.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-period">Community</span>
+          <h3>Tech Community &amp; GDG/SDG engagements</h3>
+          <p>
+            Mentoring, speaking and building with developer communities to grow practical
+            engineering and security capability across the region.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How I work</span>
+        <h2>Engineering principles I don't negotiate on.</h2>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>Defense-in-Depth</h3>
+          <p>
+            Encryption at rest and in transit, least-privilege access, input validation and
+            auditable boundaries — layered so one missed check is not a breach.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>Automated Security Gates</h3>
+          <p>
+            SAST, dependency scanning, container checks and policy enforcement inside the pipeline,
+            not as a last-minute manual review before release.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>Fault-Tolerant Architecture</h3>
+          <p>
+            Idempotent jobs, graceful degradation, health checks and observability so systems keep
+            serving when dependencies misbehave.
+          </p>
+        </article>
+      </div>
+
+      <div class="callout mt-8">
+        <div>
+          <h3>Want the full story and resume?</h3>
+          <p>Grab the structured summary or reach out for a longer conversation.</p>
+        </div>
+        <a href={~p"/contact#resume"} class="btn btn-secondary">View resume ↗</a>
+      </div>
+    </div>
+  </section>
+</Layouts.app>

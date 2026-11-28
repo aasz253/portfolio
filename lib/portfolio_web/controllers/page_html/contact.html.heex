@@ -1,0 +1,207 @@
+<Layouts.app flash={@flash} page={:contact}>
+  <section class="page-hero" id="contact">
+    <div class="container">
+      <span class="badge"><span class="badge-dot"></span>Open to global remote roles</span>
+      <h1 class="mt-6">Let's build something defensible.</h1>
+      <p class="lead mt-6">
+        Tell me what you're shipping and what keeps you up at night. I usually reply within 1–2
+        business days.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+      <div id="enquiry">
+        <span class="eyebrow">Project enquiry</span>
+        <h2 class="mt-2">Send a brief.</h2>
+        <p class="muted mt-2">The more context you give, the sharper the first reply.</p>
+
+        <.form
+          for={@form}
+          action={~p"/contact"}
+          method="post"
+          id="contact-form"
+          class="contact-form mt-6"
+        >
+          <div class="form-field">
+            <.input
+              field={@form[:name]}
+              type="text"
+              label="Name"
+              class="contact-input"
+              placeholder="Your name"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <.input
+              field={@form[:email]}
+              type="email"
+              label="Email"
+              class="contact-input"
+              placeholder="you@company.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <.input
+              field={@form[:scope]}
+              type="select"
+              label="Project scope"
+              class="contact-input"
+              prompt="Select a scope"
+              options={[
+                "AI & LLMOps pipeline",
+                "DevSecOps & CI/CD automation",
+                "Application security audit",
+                "Full-stack or payment system",
+                "Something else"
+              ]}
+            />
+          </div>
+
+          <div class="form-field">
+            <.input
+              field={@form[:message]}
+              type="textarea"
+              label="Message"
+              class="contact-input"
+              placeholder="What are you building, and where does it hurt?"
+              rows={6}
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            Send message <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </.form>
+      </div>
+
+      <div class="stack">
+        <a class="contact-card" href="mailto:antonysifuna07@gmail.com">
+          <span class="contact-card-icon" aria-hidden="true">@</span>
+          <span>
+            <strong>Email</strong>
+            <span>antonysifuna07@gmail.com</span>
+          </span>
+        </a>
+
+        <a class="contact-card" href="https://wa.me/254723915661" target="_blank" rel="noopener">
+          <span class="contact-card-icon" aria-hidden="true">WA</span>
+          <span>
+            <strong>WhatsApp / Phone</strong>
+            <span>+254 723 915 661</span>
+          </span>
+        </a>
+
+        <a class="contact-card" href="https://github.com/aasz253" target="_blank" rel="noopener">
+          <span class="contact-card-icon" aria-hidden="true">GH</span>
+          <span>
+            <strong>GitHub</strong>
+            <span>github.com/aasz253</span>
+          </span>
+        </a>
+
+        <a
+          class="contact-card"
+          href="https://www.linkedin.com/in/anthonysifuna"
+          target="_blank"
+          rel="noopener"
+        >
+          <span class="contact-card-icon" aria-hidden="true">IN</span>
+          <span>
+            <strong>LinkedIn</strong>
+            <span>Anthony Sifuna</span>
+          </span>
+        </a>
+
+        <a class="contact-card" href="https://sifunacodex.top" target="_blank" rel="noopener">
+          <span class="contact-card-icon" aria-hidden="true">WEB</span>
+          <span>
+            <strong>Website</strong>
+            <span>sifunacodex.top</span>
+          </span>
+        </a>
+
+        <div class="callout">
+          <div>
+            <h3>Prefer a live brief?</h3>
+            <p>WhatsApp is the fastest route for quick scoping conversations.</p>
+          </div>
+          <a
+            href="https://wa.me/254723915661"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener"
+          >
+            Chat ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="resume">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Resume summary</span>
+        <h2>Structured, printable and to the point.</h2>
+        <p>Use your browser's print dialog to save this section as a PDF.</p>
+      </div>
+
+      <div class="resume">
+        <div class="resume-header">
+          <div>
+            <h3>Anthony Sifuna</h3>
+            <p class="muted">Founder, SifunaCodex</p>
+          </div>
+          <button type="button" class="btn btn-secondary no-print" data-print="true">
+            Print / Save PDF
+          </button>
+        </div>
+
+        <div class="resume-row">
+          <span>Brand</span>
+          <span>SifunaCodex · sifunacodex.top</span>
+        </div>
+        <div class="resume-row">
+          <span>Titles</span>
+          <span>AI DevSecOps Engineer · Software Engineer · Cybersecurity &amp; Application Security Engineer</span>
+        </div>
+        <div class="resume-row">
+          <span>Location</span>
+          <span>Nairobi / Western Kenya — remote with global teams</span>
+        </div>
+        <div class="resume-row">
+          <span>Philosophy</span>
+          <span>Break. Secure. Repeat. — deployed, monitored and defensible systems.</span>
+        </div>
+        <div class="resume-row">
+          <span>Experience</span>
+          <span>
+            Founder &amp; AI DevSecOps Engineer at SifunaCodex; DevSecOps / Security Lead at KORUSA;
+            IoT smart street-lighting and vehicle-counting systems; GDG/SDG community engagements.
+          </span>
+        </div>
+        <div class="resume-row">
+          <span>Systems</span>
+          <span>
+            PushForge CLI, ZeroTrust-Hub, Lumino Health Platform, Rentflow Homes,
+            LLM &amp; RAG Security Pipelines, ASDO (asdo.co.ke), The Flavour Lab Hotel Kakamega
+            (theflavourlabhotelkakamega.com).
+          </span>
+        </div>
+        <div class="resume-row">
+          <span>Contact</span>
+          <span>antonysifuna07@gmail.com · +254 723 915 661 · github.com/aasz253</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layouts.app>
