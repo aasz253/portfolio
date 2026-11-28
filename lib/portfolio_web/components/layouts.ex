@@ -61,7 +61,7 @@ defmodule PortfolioWeb.Layouts do
         <div class="footer-links">
           <a href="https://sifunacodex.top" target="_blank" rel="noopener">Website</a>
           <a href="https://github.com/aasz253" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/anthonysifuna" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/sifuna-codex-3238203b4" target="_blank" rel="noopener">LinkedIn</a>
           <a href="mailto:antonysifuna07@gmail.com">Email</a>
         </div>
       </div>

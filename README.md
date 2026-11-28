@@ -39,3 +39,30 @@ Then visit [localhost:4000](http://localhost:4000).
 
 Run all checks with `mix precommit` (compile with warnings-as-errors, format and test).
 In production, run `mix assets.deploy` before starting the server.
+
+## Docker / Vercel
+
+The root `Dockerfile` builds a prod release and serves it on `$PORT` (default `80`). `vercel.json`
+selects Vercel's Container runtime, so a `git push` to `main` rebuilds the image.
+
+Required environment variable:
+
+- `SECRET_KEY_BASE` — generate with `mix phx.gen.secret` and set it in Vercel project settings.
+
+Optional:
+
+- `PHX_HOST` — overrides the public host; defaults to Vercel's `VERCEL_URL`.
+- `PORT` — defaults to `80` in the container.
+
+Deploy from the CLI with:
+
+```bash
+vercel --prod
+```
+
+Or build and run locally with Docker:
+
+```bash
+docker build -t sifunacodex-portfolio .
+docker run --rm -p 4000:80 -e SECRET_KEY_BASE="$(mix phx.gen.secret)" sifunacodex-portfolio
+```

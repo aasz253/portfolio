@@ -67,7 +67,7 @@ defmodule Portfolio.MixProject do
       setup: ["deps.get", "assets.setup", "assets.build"],
       "assets.setup": ["esbuild.install --if-missing"],
       "assets.build": ["compile", "esbuild portfolio"],
-      "assets.deploy": ["esbuild portfolio --minify", "phx.digest"],
+      "assets.deploy": ["compile", "esbuild portfolio --minify", "phx.digest"],
       precommit: ["compile --warnings-as-errors", "deps.unlock --unused", "format", "test"]
     ]
   end
